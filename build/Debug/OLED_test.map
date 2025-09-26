@@ -6,8 +6,6 @@ G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3
                               CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj (__aeabi_fadd)
 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
                               CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj (__aeabi_fdiv)
-G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
-                              CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj (__aeabi_fcmple)
 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
                               CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj (__aeabi_f2uiz)
 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-exit.o)
@@ -2198,6 +2196,12 @@ Discarded input sections
                 0x00000000      0x1c8 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
  .text.xQueuePeekFromISR
                 0x00000000       0xd8 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+ .text.uxQueueMessagesWaiting
+                0x00000000       0x3e cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+ .text.uxQueueSpacesAvailable
+                0x00000000       0x48 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+ .text.uxQueueMessagesWaitingFromISR
+                0x00000000       0x3c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
  .text.vQueueDelete
                 0x00000000       0x48 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
  .text.uxQueueGetQueueNumber
@@ -2802,6 +2806,10 @@ Discarded input sections
                 0x00000000       0x2a cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
  .text.osMessageQueueGetMsgSize
                 0x00000000       0x2a cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+ .text.osMessageQueueGetCount
+                0x00000000       0x40 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+ .text.osMessageQueueGetSpace
+                0x00000000       0x6a cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
  .text.osMessageQueueDelete
                 0x00000000       0x48 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
  .text.osMemoryPoolNew
@@ -3994,8 +4002,6 @@ Discarded input sections
  .bss           0x00000000        0x0 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
  .data          0x00000000        0x0 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
  .bss           0x00000000        0x0 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
- .data          0x00000000        0x0 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
- .bss           0x00000000        0x0 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
  .data          0x00000000        0x0 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
  .bss           0x00000000        0x0 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
  .text          0x00000000        0x0 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-exit.o)
@@ -4478,7 +4484,7 @@ LOAD G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi
                 0x08000000                g_pfnVectors
                 0x0800010c                        . = ALIGN (0x4)
 
-.text           0x08000110     0x6064
+.text           0x08000110     0x5dc4
                 0x08000110                        . = ALIGN (0x4)
  *(.text)
  .text          0x08000110       0x40 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
@@ -4501,649 +4507,617 @@ LOAD G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi
                 0x0800036c                __aeabi_fmul
                 0x080004d4                __aeabi_fdiv
                 0x080004d4                __divsf3
- .text          0x0800060c       0xec G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
-                0x0800060c                __gesf2
-                0x0800060c                __gtsf2
-                0x08000614                __lesf2
-                0x08000614                __ltsf2
-                0x0800061c                __nesf2
-                0x0800061c                __eqsf2
-                0x0800061c                __cmpsf2
-                0x0800067c                __aeabi_cfrcmple
-                0x08000684                __aeabi_cfcmpeq
-                0x08000684                __aeabi_cfcmple
-                0x08000694                __aeabi_fcmpeq
-                0x080006a8                __aeabi_fcmplt
-                0x080006bc                __aeabi_fcmple
-                0x080006d0                __aeabi_fcmpge
-                0x080006e4                __aeabi_fcmpgt
- .text          0x080006f8       0x40 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
-                0x080006f8                __fixunssfsi
-                0x080006f8                __aeabi_f2uiz
+ .text          0x0800060c       0x40 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
+                0x0800060c                __fixunssfsi
+                0x0800060c                __aeabi_f2uiz
  *(.text*)
  .text.SystemInit
-                0x08000738        0xc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
-                0x08000738                SystemInit
+                0x0800064c        0xc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
+                0x0800064c                SystemInit
  .text.HAL_TIM_Base_Init
-                0x08000744       0x9e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
-                0x08000744                HAL_TIM_Base_Init
+                0x08000658       0x9e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
+                0x08000658                HAL_TIM_Base_Init
  .text.HAL_TIM_Base_MspInit
-                0x080007e2       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
-                0x080007e2                HAL_TIM_Base_MspInit
+                0x080006f6       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
+                0x080006f6                HAL_TIM_Base_MspInit
  .text.HAL_TIM_Base_Start_IT
-                0x080007f4       0xa4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
-                0x080007f4                HAL_TIM_Base_Start_IT
+                0x08000708       0xa4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
+                0x08000708                HAL_TIM_Base_Start_IT
  .text.HAL_TIM_IRQHandler
-                0x08000898      0x1e0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
-                0x08000898                HAL_TIM_IRQHandler
+                0x080007ac      0x1e0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
+                0x080007ac                HAL_TIM_IRQHandler
  .text.HAL_TIM_OC_DelayElapsedCallback
-                0x08000a78       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
-                0x08000a78                HAL_TIM_OC_DelayElapsedCallback
+                0x0800098c       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
+                0x0800098c                HAL_TIM_OC_DelayElapsedCallback
  .text.HAL_TIM_IC_CaptureCallback
-                0x08000a8a       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
-                0x08000a8a                HAL_TIM_IC_CaptureCallback
+                0x0800099e       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
+                0x0800099e                HAL_TIM_IC_CaptureCallback
  .text.HAL_TIM_PWM_PulseFinishedCallback
-                0x08000a9c       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
-                0x08000a9c                HAL_TIM_PWM_PulseFinishedCallback
+                0x080009b0       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
+                0x080009b0                HAL_TIM_PWM_PulseFinishedCallback
  .text.HAL_TIM_TriggerCallback
-                0x08000aae       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
-                0x08000aae                HAL_TIM_TriggerCallback
+                0x080009c2       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
+                0x080009c2                HAL_TIM_TriggerCallback
  .text.TIM_Base_SetConfig
-                0x08000ac0       0xdc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
-                0x08000ac0                TIM_Base_SetConfig
+                0x080009d4       0xdc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
+                0x080009d4                TIM_Base_SetConfig
  .text.HAL_TIMEx_CommutCallback
-                0x08000b9c       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
-                0x08000b9c                HAL_TIMEx_CommutCallback
+                0x08000ab0       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
+                0x08000ab0                HAL_TIMEx_CommutCallback
  .text.HAL_TIMEx_BreakCallback
-                0x08000bae       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
-                0x08000bae                HAL_TIMEx_BreakCallback
+                0x08000ac2       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
+                0x08000ac2                HAL_TIMEx_BreakCallback
  .text.HAL_Init
-                0x08000bc0       0x2c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
-                0x08000bc0                HAL_Init
+                0x08000ad4       0x2c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+                0x08000ad4                HAL_Init
  .text.HAL_IncTick
-                0x08000bec       0x24 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
-                0x08000bec                HAL_IncTick
+                0x08000b00       0x24 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+                0x08000b00                HAL_IncTick
  .text.HAL_GetTick
-                0x08000c10       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
-                0x08000c10                HAL_GetTick
+                0x08000b24       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+                0x08000b24                HAL_GetTick
  .text.HAL_RCC_OscConfig
-                0x08000c24      0x504 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x08000c24                HAL_RCC_OscConfig
+                0x08000b38      0x504 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x08000b38                HAL_RCC_OscConfig
  .text.HAL_RCC_ClockConfig
-                0x08001128      0x1d4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x08001128                HAL_RCC_ClockConfig
+                0x0800103c      0x1d4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x0800103c                HAL_RCC_ClockConfig
  .text.HAL_RCC_GetSysClockFreq
-                0x080012fc       0xa8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x080012fc                HAL_RCC_GetSysClockFreq
+                0x08001210       0xa8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x08001210                HAL_RCC_GetSysClockFreq
  .text.HAL_RCC_GetHCLKFreq
-                0x080013a4       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x080013a4                HAL_RCC_GetHCLKFreq
+                0x080012b8       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x080012b8                HAL_RCC_GetHCLKFreq
  .text.HAL_RCC_GetPCLK1Freq
-                0x080013b8       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x080013b8                HAL_RCC_GetPCLK1Freq
+                0x080012cc       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x080012cc                HAL_RCC_GetPCLK1Freq
  .text.HAL_RCC_GetClockConfig
-                0x080013e0       0x60 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x080013e0                HAL_RCC_GetClockConfig
+                0x080012f4       0x60 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x080012f4                HAL_RCC_GetClockConfig
  .text.RCC_Delay
-                0x08001440       0x3c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x08001354       0x3c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
  .text.HAL_GPIO_Init
-                0x0800147c      0x308 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
-                0x0800147c                HAL_GPIO_Init
+                0x08001390      0x308 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
+                0x08001390                HAL_GPIO_Init
  .text.HAL_GPIO_WritePin
-                0x08001784       0x30 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
-                0x08001784                HAL_GPIO_WritePin
+                0x08001698       0x30 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
+                0x08001698                HAL_GPIO_WritePin
  .text.__NVIC_SetPriorityGrouping
-                0x080017b4       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x080016c8       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .text.__NVIC_GetPriorityGrouping
-                0x080017fc       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x08001710       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .text.__NVIC_EnableIRQ
-                0x08001818       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x0800172c       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .text.__NVIC_SetPriority
-                0x08001850       0x54 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x08001764       0x54 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .text.NVIC_EncodePriority
-                0x080018a4       0x64 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x080017b8       0x64 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .text.HAL_NVIC_SetPriorityGrouping
-                0x08001908       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
-                0x08001908                HAL_NVIC_SetPriorityGrouping
+                0x0800181c       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x0800181c                HAL_NVIC_SetPriorityGrouping
  .text.HAL_NVIC_SetPriority
-                0x0800191e       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
-                0x0800191e                HAL_NVIC_SetPriority
+                0x08001832       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x08001832                HAL_NVIC_SetPriority
  .text.HAL_NVIC_EnableIRQ
-                0x08001956       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
-                0x08001956                HAL_NVIC_EnableIRQ
+                0x0800186a       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x0800186a                HAL_NVIC_EnableIRQ
  .text.HAL_SPI_Init
-                0x08001972      0x108 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
-                0x08001972                HAL_SPI_Init
+                0x08001886      0x108 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
+                0x08001886                HAL_SPI_Init
  .text.HAL_SPI_Transmit
-                0x08001a7a      0x288 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
-                0x08001a7a                HAL_SPI_Transmit
+                0x0800198e      0x288 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
+                0x0800198e                HAL_SPI_Transmit
  .text.HAL_SPI_Receive
-                0x08001d02      0x232 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
-                0x08001d02                HAL_SPI_Receive
+                0x08001c16      0x232 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
+                0x08001c16                HAL_SPI_Receive
  .text.HAL_SPI_TransmitReceive
-                0x08001f34      0x352 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
-                0x08001f34                HAL_SPI_TransmitReceive
- *fill*         0x08002286        0x2 
+                0x08001e48      0x352 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
+                0x08001e48                HAL_SPI_TransmitReceive
+ *fill*         0x0800219a        0x2 
  .text.SPI_WaitFlagStateUntilTimeout
-                0x08002288      0x110 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
+                0x0800219c      0x110 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
  .text.SPI_EndRxTransaction
-                0x08002398       0xa4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
+                0x080022ac       0xa4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
  .text.SPI_EndRxTxTransaction
-                0x0800243c       0x62 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
+                0x08002350       0x62 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
  .text.vListInitialise
-                0x0800249e       0x3e cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
-                0x0800249e                vListInitialise
+                0x080023b2       0x3e cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
+                0x080023b2                vListInitialise
  .text.vListInitialiseItem
-                0x080024dc       0x18 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
-                0x080024dc                vListInitialiseItem
+                0x080023f0       0x18 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
+                0x080023f0                vListInitialiseItem
  .text.vListInsertEnd
-                0x080024f4       0x46 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
-                0x080024f4                vListInsertEnd
+                0x08002408       0x46 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
+                0x08002408                vListInsertEnd
  .text.vListInsert
-                0x0800253a       0x70 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
-                0x0800253a                vListInsert
+                0x0800244e       0x70 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
+                0x0800244e                vListInsert
  .text.uxListRemove
-                0x080025aa       0x52 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
-                0x080025aa                uxListRemove
+                0x080024be       0x52 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
+                0x080024be                uxListRemove
  .text.xQueueGenericReset
-                0x080025fc       0xd4 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x080025fc                xQueueGenericReset
+                0x08002510       0xd4 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08002510                xQueueGenericReset
  .text.xQueueGenericCreateStatic
-                0x080026d0       0xfa cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x080026d0                xQueueGenericCreateStatic
+                0x080025e4       0xfa cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x080025e4                xQueueGenericCreateStatic
  .text.xQueueGenericCreate
-                0x080027ca       0x76 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x080027ca                xQueueGenericCreate
+                0x080026de       0x76 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x080026de                xQueueGenericCreate
  .text.prvInitialiseNewQueue
-                0x08002840       0x46 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
- *fill*         0x08002886        0x2 
+                0x08002754       0x46 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+ *fill*         0x0800279a        0x2 
  .text.xQueueGenericSend
-                0x08002888      0x204 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x08002888                xQueueGenericSend
+                0x0800279c      0x204 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x0800279c                xQueueGenericSend
  .text.xQueueGenericSendFromISR
-                0x08002a8c      0x13c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x08002a8c                xQueueGenericSendFromISR
+                0x080029a0      0x13c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x080029a0                xQueueGenericSendFromISR
  .text.xQueueReceive
-                0x08002bc8      0x1c4 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x08002bc8                xQueueReceive
+                0x08002adc      0x1c4 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08002adc                xQueueReceive
  .text.xQueueReceiveFromISR
-                0x08002d8c      0x104 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x08002d8c                xQueueReceiveFromISR
- .text.uxQueueMessagesWaiting
-                0x08002e90       0x3e cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x08002e90                uxQueueMessagesWaiting
- .text.uxQueueSpacesAvailable
-                0x08002ece       0x48 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x08002ece                uxQueueSpacesAvailable
- .text.uxQueueMessagesWaitingFromISR
-                0x08002f16       0x3c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x08002f16                uxQueueMessagesWaitingFromISR
+                0x08002ca0      0x104 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08002ca0                xQueueReceiveFromISR
  .text.prvCopyDataToQueue
-                0x08002f52       0xd4 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08002da4       0xd4 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
  .text.prvCopyDataFromQueue
-                0x08003026       0x4c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08002e78       0x4c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
  .text.prvUnlockQueue
-                0x08003072       0xa4 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08002ec4       0xa4 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
  .text.prvIsQueueEmpty
-                0x08003116       0x2c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08002f68       0x2c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
  .text.prvIsQueueFull
-                0x08003142       0x30 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
- *fill*         0x08003172        0x2 
+                0x08002f94       0x30 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
  .text.vQueueAddToRegistry
-                0x08003174       0x50 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x08003174                vQueueAddToRegistry
+                0x08002fc4       0x50 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08002fc4                vQueueAddToRegistry
  .text.vQueueWaitForMessageRestricted
-                0x080031c4       0x68 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x080031c4                vQueueWaitForMessageRestricted
+                0x08003014       0x68 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08003014                vQueueWaitForMessageRestricted
  .text.xTaskCreateStatic
-                0x0800322c       0xc0 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x0800322c                xTaskCreateStatic
+                0x0800307c       0xc0 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x0800307c                xTaskCreateStatic
  .text.xTaskCreate
-                0x080032ec       0x8a cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x080032ec                xTaskCreate
+                0x0800313c       0x8a cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x0800313c                xTaskCreate
  .text.prvInitialiseNewTask
-                0x08003376      0x120 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
- *fill*         0x08003496        0x2 
+                0x080031c6      0x120 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+ *fill*         0x080032e6        0x2 
  .text.prvAddNewTaskToReadyList
-                0x08003498       0xe0 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x080032e8       0xe0 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
  .text.vTaskDelay
-                0x08003578       0x6c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08003578                vTaskDelay
+                0x080033c8       0x6c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x080033c8                vTaskDelay
  .text.vTaskStartScheduler
-                0x080035e4       0xd0 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x080035e4                vTaskStartScheduler
+                0x08003434       0xd0 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08003434                vTaskStartScheduler
  .text.vTaskSuspendAll
-                0x080036b4       0x1c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x080036b4                vTaskSuspendAll
+                0x08003504       0x1c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08003504                vTaskSuspendAll
  .text.xTaskResumeAll
-                0x080036d0      0x13c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x080036d0                xTaskResumeAll
+                0x08003520      0x13c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08003520                xTaskResumeAll
  .text.xTaskGetTickCount
-                0x0800380c       0x1c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x0800380c                xTaskGetTickCount
+                0x0800365c       0x1c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x0800365c                xTaskGetTickCount
  .text.xTaskIncrementTick
-                0x08003828      0x174 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08003828                xTaskIncrementTick
+                0x08003678      0x174 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08003678                xTaskIncrementTick
  .text.vTaskSwitchContext
-                0x0800399c       0xbc cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x0800399c                vTaskSwitchContext
+                0x080037ec       0xbc cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x080037ec                vTaskSwitchContext
  .text.vTaskPlaceOnEventList
-                0x08003a58       0x4c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08003a58                vTaskPlaceOnEventList
+                0x080038a8       0x4c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x080038a8                vTaskPlaceOnEventList
  .text.vTaskPlaceOnEventListRestricted
-                0x08003aa4       0x58 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08003aa4                vTaskPlaceOnEventListRestricted
+                0x080038f4       0x58 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x080038f4                vTaskPlaceOnEventListRestricted
  .text.xTaskRemoveFromEventList
-                0x08003afc       0xc8 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08003afc                xTaskRemoveFromEventList
+                0x0800394c       0xc8 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x0800394c                xTaskRemoveFromEventList
  .text.vTaskInternalSetTimeOutState
-                0x08003bc4       0x2c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08003bc4                vTaskInternalSetTimeOutState
+                0x08003a14       0x2c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08003a14                vTaskInternalSetTimeOutState
  .text.xTaskCheckForTimeOut
-                0x08003bf0       0xc8 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08003bf0                xTaskCheckForTimeOut
+                0x08003a40       0xc8 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08003a40                xTaskCheckForTimeOut
  .text.vTaskMissedYield
-                0x08003cb8       0x18 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08003cb8                vTaskMissedYield
+                0x08003b08       0x18 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08003b08                vTaskMissedYield
  .text.prvIdleTask
-                0x08003cd0       0x30 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08003b20       0x30 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
  .text.prvInitialiseTaskLists
-                0x08003d00       0x80 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08003b50       0x80 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
  .text.prvCheckTasksWaitingTermination
-                0x08003d80       0x5c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08003bd0       0x5c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
  .text.prvDeleteTCB
-                0x08003ddc       0x60 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08003c2c       0x60 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
  .text.prvResetNextTaskUnblockTime
-                0x08003e3c       0x40 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08003c8c       0x40 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
  .text.xTaskGetSchedulerState
-                0x08003e7c       0x3c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08003e7c                xTaskGetSchedulerState
+                0x08003ccc       0x3c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08003ccc                xTaskGetSchedulerState
  .text.xTaskPriorityDisinherit
-                0x08003eb8       0xe0 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08003eb8                xTaskPriorityDisinherit
+                0x08003d08       0xe0 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08003d08                xTaskPriorityDisinherit
  .text.prvAddCurrentTaskToDelayedList
-                0x08003f98       0xa8 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08003de8       0xa8 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
  .text.xTimerCreateTimerTask
-                0x08004040       0x94 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
-                0x08004040                xTimerCreateTimerTask
+                0x08003e90       0x94 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08003e90                xTimerCreateTimerTask
  .text.xTimerGenericCommand
-                0x080040d4       0x9c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
-                0x080040d4                xTimerGenericCommand
+                0x08003f24       0x9c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08003f24                xTimerGenericCommand
  .text.prvProcessExpiredTimer
-                0x08004170       0x9c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08003fc0       0x9c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
  .text.prvTimerTask
-                0x0800420c       0x26 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
- *fill*         0x08004232        0x2 
+                0x0800405c       0x26 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+ *fill*         0x08004082        0x2 
  .text.prvProcessTimerOrBlockTask
-                0x08004234       0x9c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08004084       0x9c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
  .text.prvGetNextExpireTime
-                0x080042d0       0x44 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08004120       0x44 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
  .text.prvSampleTimeNow
-                0x08004314       0x40 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08004164       0x40 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
  .text.prvInsertTimerInActiveList
-                0x08004354       0x84 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x080041a4       0x84 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
  .text.prvProcessReceivedCommands
-                0x080043d8      0x1cc cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08004228      0x1cc cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
  .text.prvSwitchTimerLists
-                0x080045a4       0xcc cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x080043f4       0xcc cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
  .text.prvCheckForValidListAndQueue
-                0x08004670       0x80 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x080044c0       0x80 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
  .text.__NVIC_SetPriority
-                0x080046f0       0x54 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x08004540       0x54 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
  .text.SysTick_Handler
-                0x08004744       0x20 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x08004744                SysTick_Handler
+                0x08004594       0x20 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x08004594                SysTick_Handler
  .text.SVC_Setup
-                0x08004764       0x12 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
- *fill*         0x08004776        0x2 
+                0x080045b4       0x12 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+ *fill*         0x080045c6        0x2 
  .text.osKernelInitialize
-                0x08004778       0x44 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x08004778                osKernelInitialize
+                0x080045c8       0x44 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x080045c8                osKernelInitialize
  .text.osKernelStart
-                0x080047bc       0x4c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x080047bc                osKernelStart
+                0x0800460c       0x4c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x0800460c                osKernelStart
  .text.osThreadNew
-                0x08004808      0x124 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x08004808                osThreadNew
- .text.osDelay  0x0800492c       0x36 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x0800492c                osDelay
+                0x08004658      0x124 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x08004658                osThreadNew
+ .text.osDelay  0x0800477c       0x36 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x0800477c                osDelay
  .text.osMessageQueueNew
-                0x08004962       0xe6 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x08004962                osMessageQueueNew
+                0x080047b2       0xe6 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x080047b2                osMessageQueueNew
  .text.osMessageQueuePut
-                0x08004a48       0xc0 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x08004a48                osMessageQueuePut
+                0x08004898       0xc0 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x08004898                osMessageQueuePut
  .text.osMessageQueueGet
-                0x08004b08       0xbc cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x08004b08                osMessageQueueGet
- .text.osMessageQueueGetCount
-                0x08004bc4       0x40 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x08004bc4                osMessageQueueGetCount
- .text.osMessageQueueGetSpace
-                0x08004c04       0x6a cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x08004c04                osMessageQueueGetSpace
+                0x08004958       0xbc cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x08004958                osMessageQueueGet
  .text.osMessageQueueReset
-                0x08004c6e       0x44 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x08004c6e                osMessageQueueReset
- *fill*         0x08004cb2        0x2 
+                0x08004a14       0x44 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x08004a14                osMessageQueueReset
  .text.vApplicationGetIdleTaskMemory
-                0x08004cb4       0x30 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x08004cb4                vApplicationGetIdleTaskMemory
+                0x08004a58       0x30 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x08004a58                vApplicationGetIdleTaskMemory
  .text.vApplicationGetTimerTaskMemory
-                0x08004ce4       0x34 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x08004ce4                vApplicationGetTimerTaskMemory
+                0x08004a88       0x34 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x08004a88                vApplicationGetTimerTaskMemory
  .text.pvPortMalloc
-                0x08004d18      0x19c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
-                0x08004d18                pvPortMalloc
+                0x08004abc      0x19c cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
+                0x08004abc                pvPortMalloc
  .text.vPortFree
-                0x08004eb4       0xc8 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
-                0x08004eb4                vPortFree
+                0x08004c58       0xc8 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
+                0x08004c58                vPortFree
  .text.prvHeapInit
-                0x08004f7c       0xc4 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
+                0x08004d20       0xc4 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
  .text.prvInsertBlockIntoFreeList
-                0x08005040       0xb0 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
+                0x08004de4       0xb0 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
  .text.pxPortInitialiseStack
-                0x080050f0       0x58 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
-                0x080050f0                pxPortInitialiseStack
+                0x08004e94       0x58 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
+                0x08004e94                pxPortInitialiseStack
  .text.prvTaskExitError
-                0x08005148       0x58 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
+                0x08004eec       0x58 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
+ *fill*         0x08004f44        0xc 
  .text.SVC_Handler
-                0x080051a0       0x28 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
-                0x080051a0                SVC_Handler
+                0x08004f50       0x28 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
+                0x08004f50                SVC_Handler
  .text.prvPortStartFirstTask
-                0x080051c8       0x20 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
+                0x08004f78       0x20 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
  .text.xPortStartScheduler
-                0x080051e8       0xe4 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
-                0x080051e8                xPortStartScheduler
+                0x08004f98       0xe4 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
+                0x08004f98                xPortStartScheduler
  .text.vPortEnterCritical
-                0x080052cc       0x60 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
-                0x080052cc                vPortEnterCritical
+                0x0800507c       0x60 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
+                0x0800507c                vPortEnterCritical
  .text.vPortExitCritical
-                0x0800532c       0x54 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
-                0x0800532c                vPortExitCritical
+                0x080050dc       0x54 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
+                0x080050dc                vPortExitCritical
  .text.PendSV_Handler
-                0x08005380       0x48 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
-                0x08005380                PendSV_Handler
+                0x08005130       0x48 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
+                0x08005130                PendSV_Handler
  .text.xPortSysTickHandler
-                0x080053c8       0x44 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
-                0x080053c8                xPortSysTickHandler
+                0x08005178       0x44 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
+                0x08005178                xPortSysTickHandler
  .text.vPortSetupTimerInterrupt
-                0x0800540c       0x44 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
-                0x0800540c                vPortSetupTimerInterrupt
+                0x080051bc       0x44 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
+                0x080051bc                vPortSetupTimerInterrupt
  .text.vPortValidateInterruptPriority
-                0x08005450       0x80 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
-                0x08005450                vPortValidateInterruptPriority
- .text.main     0x080054d0       0x24 CMakeFiles/OLED_test.dir/Core/Src/main.c.obj
-                0x080054d0                main
+                0x08005200       0x80 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
+                0x08005200                vPortValidateInterruptPriority
+ .text.main     0x08005280       0x24 CMakeFiles/OLED_test.dir/Core/Src/main.c.obj
+                0x08005280                main
  .text.SystemClock_Config
-                0x080054f4       0x8a CMakeFiles/OLED_test.dir/Core/Src/main.c.obj
-                0x080054f4                SystemClock_Config
- *fill*         0x0800557e        0x2 
+                0x080052a4       0x8a CMakeFiles/OLED_test.dir/Core/Src/main.c.obj
+                0x080052a4                SystemClock_Config
+ *fill*         0x0800532e        0x2 
  .text.HAL_TIM_PeriodElapsedCallback
-                0x08005580       0x24 CMakeFiles/OLED_test.dir/Core/Src/main.c.obj
-                0x08005580                HAL_TIM_PeriodElapsedCallback
+                0x08005330       0x24 CMakeFiles/OLED_test.dir/Core/Src/main.c.obj
+                0x08005330                HAL_TIM_PeriodElapsedCallback
  .text.Error_Handler
-                0x080055a4        0xc CMakeFiles/OLED_test.dir/Core/Src/main.c.obj
-                0x080055a4                Error_Handler
+                0x08005354        0xc CMakeFiles/OLED_test.dir/Core/Src/main.c.obj
+                0x08005354                Error_Handler
  .text.MX_GPIO_Init
-                0x080055b0       0xc0 CMakeFiles/OLED_test.dir/Core/Src/gpio.c.obj
-                0x080055b0                MX_GPIO_Init
+                0x08005360       0xc0 CMakeFiles/OLED_test.dir/Core/Src/gpio.c.obj
+                0x08005360                MX_GPIO_Init
  .text.MX_FREERTOS_Init
-                0x08005670       0x80 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
-                0x08005670                MX_FREERTOS_Init
+                0x08005420       0x80 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
+                0x08005420                MX_FREERTOS_Init
  .text.StartDefaultTask
-                0x080056f0       0x10 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
-                0x080056f0                StartDefaultTask
+                0x080054a0       0x10 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
+                0x080054a0                StartDefaultTask
  .text.StartTLE5012Btask02
-                0x08005700       0xc4 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
-                0x08005700                StartTLE5012Btask02
+                0x080054b0       0x90 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
+                0x080054b0                StartTLE5012Btask02
  .text.StartOLEDtask
-                0x080057c4       0x84 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
-                0x080057c4                StartOLEDtask
+                0x08005540       0x68 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
+                0x08005540                StartOLEDtask
  .text.MX_SPI1_Init
-                0x08005848       0x70 CMakeFiles/OLED_test.dir/Core/Src/spi.c.obj
-                0x08005848                MX_SPI1_Init
+                0x080055a8       0x70 CMakeFiles/OLED_test.dir/Core/Src/spi.c.obj
+                0x080055a8                MX_SPI1_Init
  .text.HAL_SPI_MspInit
-                0x080058b8       0x7c CMakeFiles/OLED_test.dir/Core/Src/spi.c.obj
-                0x080058b8                HAL_SPI_MspInit
+                0x08005618       0x7c CMakeFiles/OLED_test.dir/Core/Src/spi.c.obj
+                0x08005618                HAL_SPI_MspInit
  .text.NMI_Handler
-                0x08005934        0x8 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
-                0x08005934                NMI_Handler
+                0x08005694        0x8 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08005694                NMI_Handler
  .text.HardFault_Handler
-                0x0800593c        0x8 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
-                0x0800593c                HardFault_Handler
+                0x0800569c        0x8 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
+                0x0800569c                HardFault_Handler
  .text.MemManage_Handler
-                0x08005944        0x8 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
-                0x08005944                MemManage_Handler
+                0x080056a4        0x8 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
+                0x080056a4                MemManage_Handler
  .text.BusFault_Handler
-                0x0800594c        0x8 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
-                0x0800594c                BusFault_Handler
+                0x080056ac        0x8 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
+                0x080056ac                BusFault_Handler
  .text.UsageFault_Handler
-                0x08005954        0x8 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
-                0x08005954                UsageFault_Handler
+                0x080056b4        0x8 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
+                0x080056b4                UsageFault_Handler
  .text.DebugMon_Handler
-                0x0800595c        0xc CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
-                0x0800595c                DebugMon_Handler
+                0x080056bc        0xc CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
+                0x080056bc                DebugMon_Handler
  .text.TIM4_IRQHandler
-                0x08005968       0x14 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
-                0x08005968                TIM4_IRQHandler
+                0x080056c8       0x14 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
+                0x080056c8                TIM4_IRQHandler
  .text.HAL_MspInit
-                0x0800597c       0x70 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_msp.c.obj
-                0x0800597c                HAL_MspInit
+                0x080056dc       0x70 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+                0x080056dc                HAL_MspInit
  .text.HAL_InitTick
-                0x080059ec       0xfc CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
-                0x080059ec                HAL_InitTick
+                0x0800574c       0xfc CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
+                0x0800574c                HAL_InitTick
  .text.Reset_Handler
-                0x08005ae8       0x48 CMakeFiles/OLED_test.dir/startup_stm32f103xb.s.obj
-                0x08005ae8                Reset_Handler
+                0x08005848       0x48 CMakeFiles/OLED_test.dir/startup_stm32f103xb.s.obj
+                0x08005848                Reset_Handler
  .text.Default_Handler
-                0x08005b30        0x2 CMakeFiles/OLED_test.dir/startup_stm32f103xb.s.obj
-                0x08005b30                RTC_Alarm_IRQHandler
-                0x08005b30                EXTI2_IRQHandler
-                0x08005b30                TIM1_CC_IRQHandler
-                0x08005b30                PVD_IRQHandler
-                0x08005b30                EXTI3_IRQHandler
-                0x08005b30                EXTI0_IRQHandler
-                0x08005b30                I2C2_EV_IRQHandler
-                0x08005b30                ADC1_2_IRQHandler
-                0x08005b30                SPI1_IRQHandler
-                0x08005b30                TAMPER_IRQHandler
-                0x08005b30                DMA1_Channel4_IRQHandler
-                0x08005b30                USART3_IRQHandler
-                0x08005b30                RTC_IRQHandler
-                0x08005b30                DMA1_Channel7_IRQHandler
-                0x08005b30                CAN1_RX1_IRQHandler
-                0x08005b30                I2C1_EV_IRQHandler
-                0x08005b30                DMA1_Channel6_IRQHandler
-                0x08005b30                TIM3_IRQHandler
-                0x08005b30                RCC_IRQHandler
-                0x08005b30                TIM1_TRG_COM_IRQHandler
-                0x08005b30                DMA1_Channel1_IRQHandler
-                0x08005b30                Default_Handler
-                0x08005b30                EXTI15_10_IRQHandler
-                0x08005b30                EXTI9_5_IRQHandler
-                0x08005b30                SPI2_IRQHandler
-                0x08005b30                DMA1_Channel5_IRQHandler
-                0x08005b30                EXTI4_IRQHandler
-                0x08005b30                USB_LP_CAN1_RX0_IRQHandler
-                0x08005b30                USB_HP_CAN1_TX_IRQHandler
-                0x08005b30                DMA1_Channel3_IRQHandler
-                0x08005b30                TIM1_UP_IRQHandler
-                0x08005b30                WWDG_IRQHandler
-                0x08005b30                TIM2_IRQHandler
-                0x08005b30                TIM1_BRK_IRQHandler
-                0x08005b30                EXTI1_IRQHandler
-                0x08005b30                USART2_IRQHandler
-                0x08005b30                I2C2_ER_IRQHandler
-                0x08005b30                DMA1_Channel2_IRQHandler
-                0x08005b30                CAN1_SCE_IRQHandler
-                0x08005b30                FLASH_IRQHandler
-                0x08005b30                USART1_IRQHandler
-                0x08005b30                I2C1_ER_IRQHandler
-                0x08005b30                USBWakeUp_IRQHandler
- *fill*         0x08005b32        0x2 
+                0x08005890        0x2 CMakeFiles/OLED_test.dir/startup_stm32f103xb.s.obj
+                0x08005890                RTC_Alarm_IRQHandler
+                0x08005890                EXTI2_IRQHandler
+                0x08005890                TIM1_CC_IRQHandler
+                0x08005890                PVD_IRQHandler
+                0x08005890                EXTI3_IRQHandler
+                0x08005890                EXTI0_IRQHandler
+                0x08005890                I2C2_EV_IRQHandler
+                0x08005890                ADC1_2_IRQHandler
+                0x08005890                SPI1_IRQHandler
+                0x08005890                TAMPER_IRQHandler
+                0x08005890                DMA1_Channel4_IRQHandler
+                0x08005890                USART3_IRQHandler
+                0x08005890                RTC_IRQHandler
+                0x08005890                DMA1_Channel7_IRQHandler
+                0x08005890                CAN1_RX1_IRQHandler
+                0x08005890                I2C1_EV_IRQHandler
+                0x08005890                DMA1_Channel6_IRQHandler
+                0x08005890                TIM3_IRQHandler
+                0x08005890                RCC_IRQHandler
+                0x08005890                TIM1_TRG_COM_IRQHandler
+                0x08005890                DMA1_Channel1_IRQHandler
+                0x08005890                Default_Handler
+                0x08005890                EXTI15_10_IRQHandler
+                0x08005890                EXTI9_5_IRQHandler
+                0x08005890                SPI2_IRQHandler
+                0x08005890                DMA1_Channel5_IRQHandler
+                0x08005890                EXTI4_IRQHandler
+                0x08005890                USB_LP_CAN1_RX0_IRQHandler
+                0x08005890                USB_HP_CAN1_TX_IRQHandler
+                0x08005890                DMA1_Channel3_IRQHandler
+                0x08005890                TIM1_UP_IRQHandler
+                0x08005890                WWDG_IRQHandler
+                0x08005890                TIM2_IRQHandler
+                0x08005890                TIM1_BRK_IRQHandler
+                0x08005890                EXTI1_IRQHandler
+                0x08005890                USART2_IRQHandler
+                0x08005890                I2C2_ER_IRQHandler
+                0x08005890                DMA1_Channel2_IRQHandler
+                0x08005890                CAN1_SCE_IRQHandler
+                0x08005890                FLASH_IRQHandler
+                0x08005890                USART1_IRQHandler
+                0x08005890                I2C1_ER_IRQHandler
+                0x08005890                USBWakeUp_IRQHandler
+ *fill*         0x08005892        0x2 
  .text.OLED_I2C_Init
-                0x08005b34       0x64 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
-                0x08005b34                OLED_I2C_Init
+                0x08005894       0x64 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+                0x08005894                OLED_I2C_Init
  .text.OLED_I2C_Start
-                0x08005b98       0x3c CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
-                0x08005b98                OLED_I2C_Start
+                0x080058f8       0x3c CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+                0x080058f8                OLED_I2C_Start
  .text.OLED_I2C_Stop
-                0x08005bd4       0x30 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
-                0x08005bd4                OLED_I2C_Stop
+                0x08005934       0x30 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+                0x08005934                OLED_I2C_Stop
  .text.OLED_I2C_SendByte
-                0x08005c04       0x7c CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
-                0x08005c04                OLED_I2C_SendByte
+                0x08005964       0x7c CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+                0x08005964                OLED_I2C_SendByte
  .text.OLED_WriteCommand
-                0x08005c80       0x2e CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
-                0x08005c80                OLED_WriteCommand
+                0x080059e0       0x2e CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+                0x080059e0                OLED_WriteCommand
  .text.OLED_WriteData
-                0x08005cae       0x2e CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
-                0x08005cae                OLED_WriteData
+                0x08005a0e       0x2e CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+                0x08005a0e                OLED_WriteData
  .text.OLED_SetCursor
-                0x08005cdc       0x46 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
-                0x08005cdc                OLED_SetCursor
+                0x08005a3c       0x46 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+                0x08005a3c                OLED_SetCursor
  .text.OLED_Clear
-                0x08005d22       0x46 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
-                0x08005d22                OLED_Clear
+                0x08005a82       0x46 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+                0x08005a82                OLED_Clear
  .text.OLED_ShowChar
-                0x08005d68       0xb0 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
-                0x08005d68                OLED_ShowChar
+                0x08005ac8       0xb0 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+                0x08005ac8                OLED_ShowChar
  .text.OLED_ShowString
-                0x08005e18       0x4a CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
-                0x08005e18                OLED_ShowString
+                0x08005b78       0x4a CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+                0x08005b78                OLED_ShowString
  .text.OLED_Pow
-                0x08005e62       0x30 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
-                0x08005e62                OLED_Pow
- *fill*         0x08005e92        0x2 
+                0x08005bc2       0x30 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+                0x08005bc2                OLED_Pow
+ *fill*         0x08005bf2        0x2 
  .text.OLED_ShowNum
-                0x08005e94       0x7c CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
-                0x08005e94                OLED_ShowNum
+                0x08005bf4       0x7c CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+                0x08005bf4                OLED_ShowNum
  .text.OLED_Init
-                0x08005f10       0xc8 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
-                0x08005f10                OLED_Init
+                0x08005c70       0xc8 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+                0x08005c70                OLED_Init
  .text.TLE5012B_Init
-                0x08005fd8       0x68 CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj
-                0x08005fd8                TLE5012B_Init
+                0x08005d38       0x68 CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj
+                0x08005d38                TLE5012B_Init
  .text.TLE5012B_ReadRegister
-                0x08006040       0x5c CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj
-                0x08006040                TLE5012B_ReadRegister
+                0x08005da0       0x5c CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj
+                0x08005da0                TLE5012B_ReadRegister
  .text.TLE5012B_ReadAngle
-                0x0800609c       0x4c CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj
-                0x0800609c                TLE5012B_ReadAngle
- .text.memset   0x080060e8       0x10 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
-                0x080060e8                memset
+                0x08005dfc       0x4c CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj
+                0x08005dfc                TLE5012B_ReadAngle
+ .text.memset   0x08005e48       0x10 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
+                0x08005e48                memset
  .text.__libc_init_array
-                0x080060f8       0x48 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
-                0x080060f8                __libc_init_array
- .text.memcpy   0x08006140       0x1c G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
-                0x08006140                memcpy
+                0x08005e58       0x48 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
+                0x08005e58                __libc_init_array
+ .text.memcpy   0x08005ea0       0x1c G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
+                0x08005ea0                memcpy
  *(.glue_7)
- .glue_7        0x0800615c        0x0 linker stubs
+ .glue_7        0x08005ebc        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x0800615c        0x0 linker stubs
+ .glue_7t       0x08005ebc        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x0800615c        0x0 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+ .eh_frame      0x08005ebc        0x0 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
  *(.init)
- .init          0x0800615c        0x4 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crti.o
-                0x0800615c                _init
- .init          0x08006160        0x8 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtn.o
+ .init          0x08005ebc        0x4 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crti.o
+                0x08005ebc                _init
+ .init          0x08005ec0        0x8 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtn.o
  *(.fini)
- .fini          0x08006168        0x4 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crti.o
-                0x08006168                _fini
- .fini          0x0800616c        0x8 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtn.o
-                0x08006174                        . = ALIGN (0x4)
-                0x08006174                        _etext = .
+ .fini          0x08005ec8        0x4 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crti.o
+                0x08005ec8                _fini
+ .fini          0x08005ecc        0x8 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtn.o
+                0x08005ed4                        . = ALIGN (0x4)
+                0x08005ed4                        _etext = .
 
-.vfp11_veneer   0x08006174        0x0
- .vfp11_veneer  0x08006174        0x0 linker stubs
+.vfp11_veneer   0x08005ed4        0x0
+ .vfp11_veneer  0x08005ed4        0x0 linker stubs
 
-.v4_bx          0x08006174        0x0
- .v4_bx         0x08006174        0x0 linker stubs
+.v4_bx          0x08005ed4        0x0
+ .v4_bx         0x08005ed4        0x0 linker stubs
 
-.iplt           0x08006174        0x0
- .iplt          0x08006174        0x0 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+.iplt           0x08005ed4        0x0
+ .iplt          0x08005ed4        0x0 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
 
-.rodata         0x08006174      0x6f4
-                0x08006174                        . = ALIGN (0x4)
+.rodata         0x08005ed4      0x6f4
+                0x08005ed4                        . = ALIGN (0x4)
  *(.rodata)
- .rodata        0x08006174        0x5 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
- *fill*         0x08006179        0x3 
- .rodata        0x0800617c        0xd cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
- *fill*         0x08006189        0x3 
- .rodata        0x0800618c       0x3b CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
+ .rodata        0x08005ed4        0x5 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+ *fill*         0x08005ed9        0x3 
+ .rodata        0x08005edc        0xd cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+ *fill*         0x08005ee9        0x3 
+ .rodata        0x08005eec       0x3b CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
  *(.rodata*)
- *fill*         0x080061c7        0x1 
+ *fill*         0x08005f27        0x1 
  .rodata.AHBPrescTable
-                0x080061c8       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
-                0x080061c8                AHBPrescTable
+                0x08005f28       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
+                0x08005f28                AHBPrescTable
  .rodata.APBPrescTable
-                0x080061d8        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
-                0x080061d8                APBPrescTable
+                0x08005f38        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
+                0x08005f38                APBPrescTable
  .rodata.aPLLMULFactorTable.1
-                0x080061e0       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x08005f40       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
  .rodata.aPredivFactorTable.0
-                0x080061f0        0x2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
- *fill*         0x080061f2        0x2 
+                0x08005f50        0x2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+ *fill*         0x08005f52        0x2 
  .rodata.defaultTask_attributes
-                0x080061f4       0x24 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
-                0x080061f4                defaultTask_attributes
+                0x08005f54       0x24 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
+                0x08005f54                defaultTask_attributes
  .rodata.TLE5012Btask_attributes
-                0x08006218       0x24 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
-                0x08006218                TLE5012Btask_attributes
+                0x08005f78       0x24 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
+                0x08005f78                TLE5012Btask_attributes
  .rodata.myOLEDtask_attributes
-                0x0800623c       0x24 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
-                0x0800623c                myOLEDtask_attributes
+                0x08005f9c       0x24 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
+                0x08005f9c                myOLEDtask_attributes
  .rodata.angleQueue_attributes
-                0x08006260       0x18 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
-                0x08006260                angleQueue_attributes
+                0x08005fc0       0x18 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
+                0x08005fc0                angleQueue_attributes
  .rodata.OLED_F8x16
-                0x08006278      0x5f0 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
-                0x08006278                OLED_F8x16
-                0x08006868                        . = ALIGN (0x4)
+                0x08005fd8      0x5f0 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+                0x08005fd8                OLED_F8x16
+                0x080065c8                        . = ALIGN (0x4)
 
-.ARM.extab      0x08006868        0x0
-                0x08006868                        . = ALIGN (0x4)
+.ARM.extab      0x080065c8        0x0
+                0x080065c8                        . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x08006868                        . = ALIGN (0x4)
+                0x080065c8                        . = ALIGN (0x4)
 
-.ARM            0x08006868        0x0
-                0x08006868                        . = ALIGN (0x4)
-                0x08006868                        __exidx_start = .
+.ARM            0x080065c8        0x0
+                0x080065c8                        . = ALIGN (0x4)
+                0x080065c8                        __exidx_start = .
  *(.ARM.exidx*)
-                0x08006868                        __exidx_end = .
-                0x08006868                        . = ALIGN (0x4)
+                0x080065c8                        __exidx_end = .
+                0x080065c8                        . = ALIGN (0x4)
 
-.preinit_array  0x08006868        0x0
-                0x08006868                        . = ALIGN (0x4)
-                0x08006868                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x080065c8        0x0
+                0x080065c8                        . = ALIGN (0x4)
+                0x080065c8                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x08006868                        PROVIDE (__preinit_array_end = .)
-                0x08006868                        . = ALIGN (0x4)
+                0x080065c8                        PROVIDE (__preinit_array_end = .)
+                0x080065c8                        . = ALIGN (0x4)
 
-.init_array     0x08006868        0x4
-                0x08006868                        . = ALIGN (0x4)
-                0x08006868                        PROVIDE (__init_array_start = .)
+.init_array     0x080065c8        0x4
+                0x080065c8                        . = ALIGN (0x4)
+                0x080065c8                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x08006868        0x4 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
-                0x0800686c                        PROVIDE (__init_array_end = .)
-                0x0800686c                        . = ALIGN (0x4)
+ .init_array    0x080065c8        0x4 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+                0x080065cc                        PROVIDE (__init_array_end = .)
+                0x080065cc                        . = ALIGN (0x4)
 
-.fini_array     0x0800686c        0x4
-                0x0800686c                        . = ALIGN (0x4)
+.fini_array     0x080065cc        0x4
+                0x080065cc                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x0800686c        0x4 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+ .fini_array    0x080065cc        0x4 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x08006870                        . = ALIGN (0x4)
-                0x08006870                        _sidata = LOADADDR (.data)
+                0x080065d0                        . = ALIGN (0x4)
+                0x080065d0                        _sidata = LOADADDR (.data)
 
-.rel.dyn        0x08006870        0x0
- .rel.iplt      0x08006870        0x0 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+.rel.dyn        0x080065d0        0x0
+ .rel.iplt      0x080065d0        0x0 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
 
-.data           0x20000000       0x10 load address 0x08006870
+.data           0x20000000       0x10 load address 0x080065d0
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
@@ -5164,10 +5138,10 @@ LOAD G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi
  *(.RamFunc*)
                 0x20000010                        . = ALIGN (0x4)
 
-.igot.plt       0x20000010        0x0 load address 0x08006880
+.igot.plt       0x20000010        0x0 load address 0x080065e0
  .igot.plt      0x20000010        0x0 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
 
-.tdata          0x20000010        0x0 load address 0x08006880
+.tdata          0x20000010        0x0 load address 0x080065e0
  *(.tdata .tdata.* .gnu.linkonce.td.*)
                 0x20000010                        . = ALIGN (0x4)
                 0x20000010                        _edata = .
@@ -5184,7 +5158,7 @@ LOAD G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi
                 [!provide]                        PROVIDE (__data_source_end = __tdata_source_end)
                 [!provide]                        PROVIDE (__data_source_size = (__data_source_end - __data_source))
 
-.tbss           0x20000010        0x0 load address 0x08006880
+.tbss           0x20000010        0x0 load address 0x080065e0
                 0x20000010                        _sbss = .
                 0x20000010                        __bss_start__ = _sbss
  *(.tbss .tbss.*)
@@ -5201,7 +5175,7 @@ LOAD G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi
                 [!provide]                        PROVIDE (__arm32_tls_tcb_offset = MAX (0x8, __tls_align))
                 [!provide]                        PROVIDE (__arm64_tls_tcb_offset = MAX (0x10, __tls_align))
 
-.bss            0x20000010     0x1a24 load address 0x08006880
+.bss            0x20000010     0x1a24 load address 0x080065e0
  *(.bss)
  .bss           0x20000010       0x1c G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
  *(.bss*)
@@ -5327,7 +5301,7 @@ LOAD G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi
                 [!provide]                        PROVIDE (__bss_size = (__bss_end - __bss_start))
 
 ._user_heap_stack
-                0x20001a34      0x604 load address 0x08006880
+                0x20001a34      0x604 load address 0x080065e0
                 0x20001a38                        . = ALIGN (0x8)
  *fill*         0x20001a34        0x4 
                 [!provide]                        PROVIDE (end = .)
@@ -5406,17 +5380,15 @@ LOAD linker stubs
  .ARM.attributes
                 0x000004c0       0x1d G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
  .ARM.attributes
-                0x000004dd       0x1d G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
+                0x000004dd       0x1d G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
  .ARM.attributes
-                0x000004fa       0x1d G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
+                0x000004fa       0x2d G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
  .ARM.attributes
-                0x00000517       0x2d G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
+                0x00000527       0x2d G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
  .ARM.attributes
-                0x00000544       0x2d G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
+                0x00000554       0x2d G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
  .ARM.attributes
-                0x00000571       0x2d G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
- .ARM.attributes
-                0x0000059e       0x1d G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtn.o
+                0x00000581       0x1d G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtn.o
 
 .comment        0x00000000       0x43
  .comment       0x00000000       0x43 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
@@ -5448,7 +5420,7 @@ LOAD linker stubs
  .comment       0x00000043       0x44 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
  .comment       0x00000043       0x44 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
 
-.debug_info     0x00000000    0x14ad7
+.debug_info     0x00000000    0x14a71
  .debug_info    0x00000000      0x222 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
  .debug_info    0x00000222     0x2959 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
  .debug_info    0x00002b7b     0x149b cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
@@ -5466,17 +5438,17 @@ LOAD linker stubs
  .debug_info    0x0001064f      0x494 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
  .debug_info    0x00010ae3      0x88f CMakeFiles/OLED_test.dir/Core/Src/main.c.obj
  .debug_info    0x00011372      0x2b7 CMakeFiles/OLED_test.dir/Core/Src/gpio.c.obj
- .debug_info    0x00011629      0x6fe CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
- .debug_info    0x00011d27      0x7bc CMakeFiles/OLED_test.dir/Core/Src/spi.c.obj
- .debug_info    0x000124e3      0x66a CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
- .debug_info    0x00012b4d      0x361 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_msp.c.obj
- .debug_info    0x00012eae      0x9a8 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
- .debug_info    0x00013856       0x30 CMakeFiles/OLED_test.dir/startup_stm32f103xb.s.obj
- .debug_info    0x00013886      0x661 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
- .debug_info    0x00013ee7      0x8e4 CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj
- .debug_info    0x000147cb       0xe0 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
- .debug_info    0x000148ab      0x10b G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
- .debug_info    0x000149b6      0x121 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
+ .debug_info    0x00011629      0x698 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
+ .debug_info    0x00011cc1      0x7bc CMakeFiles/OLED_test.dir/Core/Src/spi.c.obj
+ .debug_info    0x0001247d      0x66a CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
+ .debug_info    0x00012ae7      0x361 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+ .debug_info    0x00012e48      0x9a8 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
+ .debug_info    0x000137f0       0x30 CMakeFiles/OLED_test.dir/startup_stm32f103xb.s.obj
+ .debug_info    0x00013820      0x661 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+ .debug_info    0x00013e81      0x8e4 CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj
+ .debug_info    0x00014765       0xe0 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
+ .debug_info    0x00014845      0x10b G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
+ .debug_info    0x00014950      0x121 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
 
 .debug_abbrev   0x00000000     0x396f
  .debug_abbrev  0x00000000      0x13f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
@@ -5567,7 +5539,7 @@ LOAD linker stubs
                 0x000014a8       0x20 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
 
 .debug_rnglists
-                0x00000000      0xfe0
+                0x00000000      0xfdf
  .debug_rnglists
                 0x00000000       0x1a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
  .debug_rnglists
@@ -5603,27 +5575,27 @@ LOAD linker stubs
  .debug_rnglists
                 0x00000e2d       0x14 CMakeFiles/OLED_test.dir/Core/Src/gpio.c.obj
  .debug_rnglists
-                0x00000e41       0x28 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
+                0x00000e41       0x27 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
  .debug_rnglists
-                0x00000e69       0x1f CMakeFiles/OLED_test.dir/Core/Src/spi.c.obj
+                0x00000e68       0x1f CMakeFiles/OLED_test.dir/Core/Src/spi.c.obj
  .debug_rnglists
-                0x00000e88       0x37 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
+                0x00000e87       0x37 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
  .debug_rnglists
-                0x00000ebf       0x13 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+                0x00000ebe       0x13 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_msp.c.obj
  .debug_rnglists
-                0x00000ed2       0x20 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
+                0x00000ed1       0x20 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
  .debug_rnglists
-                0x00000ef2       0x19 CMakeFiles/OLED_test.dir/startup_stm32f103xb.s.obj
+                0x00000ef1       0x19 CMakeFiles/OLED_test.dir/startup_stm32f103xb.s.obj
  .debug_rnglists
-                0x00000f0b       0x71 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+                0x00000f0a       0x71 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
  .debug_rnglists
-                0x00000f7c       0x2b CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj
+                0x00000f7b       0x2b CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj
  .debug_rnglists
-                0x00000fa7       0x13 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
+                0x00000fa6       0x13 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
  .debug_rnglists
-                0x00000fba       0x13 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
+                0x00000fb9       0x13 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
  .debug_rnglists
-                0x00000fcd       0x13 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
+                0x00000fcc       0x13 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
 
 .debug_macro    0x00000000    0x18f7c
  .debug_macro   0x00000000      0x1a3 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
@@ -5712,7 +5684,7 @@ LOAD linker stubs
  .debug_macro   0x00018cf2      0x256 CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj
  .debug_macro   0x00018f48       0x34 CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj
 
-.debug_line     0x00000000    0x15df8
+.debug_line     0x00000000    0x15dea
  .debug_line    0x00000000      0x710 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
  .debug_line    0x00000710     0x342f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
  .debug_line    0x00003b3f     0x1805 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
@@ -5730,50 +5702,50 @@ LOAD linker stubs
  .debug_line    0x0001096b      0x726 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
  .debug_line    0x00011091      0x92c CMakeFiles/OLED_test.dir/Core/Src/main.c.obj
  .debug_line    0x000119bd      0x696 CMakeFiles/OLED_test.dir/Core/Src/gpio.c.obj
- .debug_line    0x00012053      0x9d3 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
- .debug_line    0x00012a26      0x6eb CMakeFiles/OLED_test.dir/Core/Src/spi.c.obj
- .debug_line    0x00013111      0x710 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
- .debug_line    0x00013821      0x689 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_msp.c.obj
- .debug_line    0x00013eaa      0x6f8 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
- .debug_line    0x000145a2       0x78 CMakeFiles/OLED_test.dir/startup_stm32f103xb.s.obj
- .debug_line    0x0001461a      0x9ea CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
- .debug_line    0x00015004      0x90a CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj
- .debug_line    0x0001590e      0x17e G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
- .debug_line    0x00015a8c      0x165 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
- .debug_line    0x00015bf1      0x207 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
+ .debug_line    0x00012053      0x9c5 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
+ .debug_line    0x00012a18      0x6eb CMakeFiles/OLED_test.dir/Core/Src/spi.c.obj
+ .debug_line    0x00013103      0x710 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
+ .debug_line    0x00013813      0x689 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+ .debug_line    0x00013e9c      0x6f8 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
+ .debug_line    0x00014594       0x78 CMakeFiles/OLED_test.dir/startup_stm32f103xb.s.obj
+ .debug_line    0x0001460c      0x9ea CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+ .debug_line    0x00014ff6      0x90a CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj
+ .debug_line    0x00015900      0x17e G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
+ .debug_line    0x00015a7e      0x165 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
+ .debug_line    0x00015be3      0x207 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
 
-.debug_str      0x00000000    0x94334
- .debug_str     0x00000000    0x94334 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
+.debug_str      0x00000000    0x94314
+ .debug_str     0x00000000    0x94314 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
                               0x82f7f (size before relaxing)
- .debug_str     0x00094334    0x843b0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
- .debug_str     0x00094334    0x83bbc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
- .debug_str     0x00094334    0x836b2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
- .debug_str     0x00094334    0x833ae cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
- .debug_str     0x00094334    0x83305 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
- .debug_str     0x00094334    0x835fe cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
- .debug_str     0x00094334    0x838a5 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
- .debug_str     0x00094334     0xa4b9 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
- .debug_str     0x00094334     0xbff9 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
- .debug_str     0x00094334     0xcab6 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
- .debug_str     0x00094334     0xc52b cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
- .debug_str     0x00094334    0x8d52a cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
- .debug_str     0x00094334     0xadfb cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
- .debug_str     0x00094334     0x8592 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
- .debug_str     0x00094334    0x88039 CMakeFiles/OLED_test.dir/Core/Src/main.c.obj
- .debug_str     0x00094334    0x82fcc CMakeFiles/OLED_test.dir/Core/Src/gpio.c.obj
- .debug_str     0x00094334    0x8b288 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
- .debug_str     0x00094334    0x833dd CMakeFiles/OLED_test.dir/Core/Src/spi.c.obj
- .debug_str     0x00094334    0x8358f CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
- .debug_str     0x00094334    0x833b4 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_msp.c.obj
- .debug_str     0x00094334    0x83847 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
- .debug_str     0x00094334       0x7e CMakeFiles/OLED_test.dir/startup_stm32f103xb.s.obj
- .debug_str     0x00094334    0x831c6 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
- .debug_str     0x00094334    0x87ef8 CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj
- .debug_str     0x00094334      0x209 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
- .debug_str     0x00094334      0x26a G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
- .debug_str     0x00094334      0x227 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
+ .debug_str     0x00094314    0x843b0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
+ .debug_str     0x00094314    0x83bbc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
+ .debug_str     0x00094314    0x836b2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+ .debug_str     0x00094314    0x833ae cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+ .debug_str     0x00094314    0x83305 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
+ .debug_str     0x00094314    0x835fe cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+ .debug_str     0x00094314    0x838a5 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.obj
+ .debug_str     0x00094314     0xa4b9 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
+ .debug_str     0x00094314     0xbff9 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+ .debug_str     0x00094314     0xcab6 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+ .debug_str     0x00094314     0xc52b cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+ .debug_str     0x00094314    0x8d52a cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+ .debug_str     0x00094314     0xadfb cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
+ .debug_str     0x00094314     0x8592 cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir/__/__/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM3/port.c.obj
+ .debug_str     0x00094314    0x88039 CMakeFiles/OLED_test.dir/Core/Src/main.c.obj
+ .debug_str     0x00094314    0x82fcc CMakeFiles/OLED_test.dir/Core/Src/gpio.c.obj
+ .debug_str     0x00094314    0x8b234 CMakeFiles/OLED_test.dir/Core/Src/freertos.c.obj
+ .debug_str     0x00094314    0x833dd CMakeFiles/OLED_test.dir/Core/Src/spi.c.obj
+ .debug_str     0x00094314    0x8358f CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_it.c.obj
+ .debug_str     0x00094314    0x833b4 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+ .debug_str     0x00094314    0x83847 CMakeFiles/OLED_test.dir/Core/Src/stm32f1xx_hal_timebase_tim.c.obj
+ .debug_str     0x00094314       0x7e CMakeFiles/OLED_test.dir/startup_stm32f103xb.s.obj
+ .debug_str     0x00094314    0x831c6 CMakeFiles/OLED_test.dir/Core/Src/OLED.c.obj
+ .debug_str     0x00094314    0x87ef8 CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj
+ .debug_str     0x00094314      0x209 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
+ .debug_str     0x00094314      0x26a G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
+ .debug_str     0x00094314      0x227 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
 
-.debug_frame    0x00000000     0x559c
+.debug_frame    0x00000000     0x54d4
  .debug_frame   0x00000000       0x58 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
  .debug_frame   0x00000058     0x11b8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.obj
  .debug_frame   0x00001210      0x638 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.obj
@@ -5800,11 +5772,10 @@ LOAD linker stubs
  .debug_frame   0x00005304       0xb4 CMakeFiles/OLED_test.dir/Core/Src/TLE5012B.c.obj
  .debug_frame   0x000053b8       0x4c G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
  .debug_frame   0x00005404       0x38 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
- .debug_frame   0x0000543c       0xc8 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
- .debug_frame   0x00005504       0x24 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
- .debug_frame   0x00005528       0x20 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
- .debug_frame   0x00005548       0x2c G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
- .debug_frame   0x00005574       0x28 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
+ .debug_frame   0x0000543c       0x24 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
+ .debug_frame   0x00005460       0x20 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
+ .debug_frame   0x00005480       0x2c G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
+ .debug_frame   0x000054ac       0x28 G:/app/STM32CubeCLT_1.19.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
 
 .debug_line_str
                 0x00000000       0x62

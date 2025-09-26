@@ -186,26 +186,17 @@ void StartTLE5012Btask02(void *argument)
     
     // 读取TLE5012B角度数据
     float sensor_angle = TLE5012B_ReadAngle();
-    
-    // 使用传感器数据，如果失败则使用测试数据
-    float angle_to_send;
-    if (sensor_angle >= 0.0f && sensor_angle <= 360.0f) {
-      angle_to_send = sensor_angle;  // 使用真实数据
-    } else {
-      angle_to_send = test_angle;    // 使用测试数据
-    }
-    
+
     // 将角度数据发送到队列（非阻塞方式）
-    osStatus_t queue_status = osMessageQueuePut(angleQueueHandle, &angle_to_send, 0, 0);
-    
+    osStatus_t queue_status = osMessageQueuePut(angleQueueHandle, &sensor_angle, 0, 0);
+
     if (queue_status != osOK)
     {
       // 队列操作失败，可能队列已满，尝试重置队列
       osMessageQueueReset(angleQueueHandle);
-      osMessageQueuePut(angleQueueHandle, &angle_to_send, 0, 0);
+      osMessageQueuePut(angleQueueHandle, &sensor_angle, 0, 0);
     }
     
-    test_counter++;
     
     // 任务延时50ms，保持20Hz采样率
     osDelay(1);
@@ -239,11 +230,8 @@ void StartOLEDtask(void *argument)
   for(;;)
   {
     // 检查队列状态
-    uint32_t queue_count = osMessageQueueGetCount(angleQueueHandle);
-    uint32_t queue_space = osMessageQueueGetSpace(angleQueueHandle);
-    
     // 从队列接收角度数据（等待100ms）
-    osStatus_t queue_status = osMessageQueueGet(angleQueueHandle, &received_angle, NULL, 100);
+    osMessageQueueGet(angleQueueHandle, &received_angle, NULL, 100);
 
 
         uint16_t angle_int = (uint16_t)received_angle;
