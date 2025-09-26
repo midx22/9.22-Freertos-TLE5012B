@@ -1,0 +1,7 @@
+F:/stm32/9.22 Freertos TLE5012B/build/CMakeFiles/OLED_test.dir
+F:/stm32/9.22 Freertos TLE5012B/build/CMakeFiles/edit_cache.dir
+F:/stm32/9.22 Freertos TLE5012B/build/CMakeFiles/rebuild_cache.dir
+F:/stm32/9.22 Freertos TLE5012B/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+F:/stm32/9.22 Freertos TLE5012B/build/cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir
+F:/stm32/9.22 Freertos TLE5012B/build/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+F:/stm32/9.22 Freertos TLE5012B/build/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir
